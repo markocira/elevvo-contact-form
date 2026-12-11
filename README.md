@@ -3,7 +3,7 @@
 A fully responsive, accessible contact form built from scratch using HTML5, CSS3, and Vanilla JavaScript. 
 
 ## Live Demo
-[View the live form here](https://markocira42-cmd.github.io/elevvo-contact-form/)
+[View the live form here](https://markocira.github.io/elevvo-contact-form/)
 
 ## Key Features
 - **Client-Side Validation:** Robust JavaScript logic checks for empty fields (ignoring whitespace) and validates email formats natively.
