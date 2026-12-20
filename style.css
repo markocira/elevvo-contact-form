@@ -169,6 +169,7 @@ section .heading {
   margin: 5px 0 20px 0;
   border-radius: 10px;
   border: none;
+  resize: vertical;
 }
 
 /* Individual Fields */
