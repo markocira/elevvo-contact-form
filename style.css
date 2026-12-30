@@ -97,9 +97,9 @@ main {
 /* Error-div */
 
 .error-div {
-  background-color: rgb(254, 101, 101);
+  background-color: rgb(252, 142, 142);
   color: #340000;
-  border: 1.5px solid red;
+  border: 2px solid red;
 }
 
 .error-div .x-btn:hover {
@@ -111,7 +111,7 @@ main {
 .success-div {
   background-color: lightgreen;
   color: #135000;
-  border: 1.5px solid rgb(2, 218, 2);
+  border: 2px solid rgb(2, 218, 2);
   border-radius: 10px;
 }
 
